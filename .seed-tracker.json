@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:37:40.319Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-16T15:26:07.528Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:37:40.319Z"
+  "lastSynced": "2026-12-16T15:26:07.529Z"
 }
