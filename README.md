@@ -14,11 +14,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-18 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-18 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) |
 | 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
-| 2026-12-18 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 | 2026-12-17 | [Q0.12 - Product of Two Integers](./Problems/Level-1/General/Q0.12-product-of-two-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.12-product-of-two-integers) |
