@@ -312,8 +312,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-19T13:01:14.955Z"
+    },
+    "Q0.59": {
+      "questionId": "Q0.59",
+      "title": "Check Power of Two",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.59-check-power-of-two",
+      "lastSolvedAt": "2026-12-19T13:18:32.253Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T13:01:14.955Z"
+  "lastSynced": "2026-12-19T13:18:32.253Z"
 }
