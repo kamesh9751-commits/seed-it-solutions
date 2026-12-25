@@ -442,8 +442,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
       "lastSolvedAt": "2026-12-25T12:58:25.798Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T12:58:34.449Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T12:58:25.798Z"
+  "lastSynced": "2026-12-25T12:58:34.449Z"
 }
